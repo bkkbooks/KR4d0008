@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0008/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部十三
+  hash: sha256:45a13c115213cda3430169dc406b7951391e63c6a2013c253b08e9710e7c0e92
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0008_WYG_000-1a, image: WYG1052/WYG1052-0611a.png}
+body:
+  text: 道院集要釋家𩔖提要臣等謹案道院集要三卷舊本題為道院集宋晁逈撰宋史藝文志載道院集要三卷註曰不知作者考晁公武讀書志載道院集要三卷稱元祐中侍從王古編併載古序曰文元晁公博觀内書復勤於著述其書曰道院别集曰自擇増修百法曰法藏碎金曰隨因紀述曰髦智餘書余嘗編閱之以為名理之妙雖白樂天不逮也輙刪去重􅃨總集精粹以便觀覽則此書乃王古選録逈書故名集要此本以為即道院集者誤也文獻通考列之别集門中今檢其書乃語録之流實非文集改𨽻釋家庶不失其本㫖焉乾隆四十六年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:5fbce6dc8a62b9660f0e5301d5295f599ed53c5d9246dd08709d952ff8f9b90c
+metadata:
+  title: 道院集要
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:42:20.355913'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4d0008/KR4d0008_000.txt
+hash: sha256:6562b4180a9a1e9058beac22b15bbdd79a34bff5fd2e87c18c8bdab707410abf
